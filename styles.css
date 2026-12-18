@@ -1,0 +1,61 @@
+body {
+    background-color: #fff0f5;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: #5c3b45;
+}
+button {
+    background-color: #e88ca7;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 16 px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #d65f85;
+    transform: scale(1.08);
+    transition: 0.3s;
+}
+.tarjeta {
+    background-color: white;
+    width: 80%;
+    max-width: 500px;
+    margin: 80px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+h1 {
+    color: #d65f85;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+p {
+font-size: 17px;
+line-height: 1.6;
+margin-bottom: 25px;
+}
+.tarjeta {
+    animation: aparecer 1s ease;
+}
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+img {
+    width: 200px;
+    height: auto;
+    border-radius: 15px;
+    margin: 15px 0;
+}
+.oculto {
+    display: none !important;
+}
